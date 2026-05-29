@@ -1,0 +1,66 @@
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      globalcors:
+        corsConfigurations:
+          '[/**]':
+            allowedOrigins:
+              - "http://localhost:5173"
+              - "http://localhost:3000"
+            allowedMethods:
+              - GET
+              - POST
+              - PUT
+              - DELETE
+              - OPTIONS
+            allowedHeaders:
+              - "*"
+            allowCredentials: true
+      routes:
+        - id: auth-service
+          uri: http://localhost:8081
+          predicates:
+            - Path=/auth/**
+
+        - id: doctor-service
+          uri: http://localhost:8082
+          predicates:
+            - Path=/doctors/**
+
+        - id: patient-service-patients
+          uri: http://localhost:8083
+          predicates:
+            - Path=/patients/**
+
+        - id: patient-service-beds
+          uri: http://localhost:8083
+          predicates:
+            - Path=/beds/**
+
+        - id: appointment-service
+          uri: http://localhost:8084
+          predicates:
+            - Path=/appointments/**
+
+        - id: notification-service
+          uri: http://localhost:8085
+          predicates:
+            - Path=/notify/**
+
+        - id: storage-service-discharge
+          uri: http://localhost:8086
+          predicates:
+            - Path=/discharge/**
+
+server:
+  port: 8080
+
+jwt:
+  secret: medsync-super-secret-jwt-key-2024-hospital-management-system-secure
+
+logging:
+  level:
+    org.springframework.cloud.gateway: INFO
+    com.medsync.gateway: DEBUG

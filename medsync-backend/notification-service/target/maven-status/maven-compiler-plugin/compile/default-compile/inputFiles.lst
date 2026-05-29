@@ -1,0 +1,9 @@
+C:\Users\harig\Desktop\Medsync\medsync-backend\notification-service\src\main\java\com\medsync\notification\service\NotificationService.java
+C:\Users\harig\Desktop\Medsync\medsync-backend\notification-service\src\main\java\com\medsync\notification\dto\EmailRequest.java
+C:\Users\harig\Desktop\Medsync\medsync-backend\notification-service\src\main\java\com\medsync\notification\exception\GlobalExceptionHandler.java
+C:\Users\harig\Desktop\Medsync\medsync-backend\notification-service\src\main\java\com\medsync\notification\repository\EmailLogRepository.java
+C:\Users\harig\Desktop\Medsync\medsync-backend\notification-service\src\main\java\com\medsync\notification\config\SecurityConfig.java
+C:\Users\harig\Desktop\Medsync\medsync-backend\notification-service\src\main\java\com\medsync\notification\controller\NotificationController.java
+C:\Users\harig\Desktop\Medsync\medsync-backend\notification-service\src\main\java\com\medsync\notification\entity\EmailLog.java
+C:\Users\harig\Desktop\Medsync\medsync-backend\notification-service\src\main\java\com\medsync\notification\NotificationServiceApplication.java
+C:\Users\harig\Desktop\Medsync\medsync-backend\notification-service\src\main\java\com\medsync\notification\config\AppConfig.java

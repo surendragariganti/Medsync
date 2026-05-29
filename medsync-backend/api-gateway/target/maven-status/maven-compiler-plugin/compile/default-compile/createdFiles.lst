@@ -1,0 +1,3 @@
+com\medsync\gateway\filter\JwtAuthGatewayFilter.class
+com\medsync\gateway\ApiGatewayApplication.class
+com\medsync\gateway\config\GatewayConfig.class

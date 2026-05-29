@@ -1,0 +1,11 @@
+C:\Users\harig\Desktop\Medsync\medsync-backend\auth-service\src\main\java\com\medsync\auth\dto\RegisterRequest.java
+C:\Users\harig\Desktop\Medsync\medsync-backend\auth-service\src\main\java\com\medsync\auth\AuthServiceApplication.java
+C:\Users\harig\Desktop\Medsync\medsync-backend\auth-service\src\main\java\com\medsync\auth\dto\LoginRequest.java
+C:\Users\harig\Desktop\Medsync\medsync-backend\auth-service\src\main\java\com\medsync\auth\util\JwtUtil.java
+C:\Users\harig\Desktop\Medsync\medsync-backend\auth-service\src\main\java\com\medsync\auth\controller\AuthController.java
+C:\Users\harig\Desktop\Medsync\medsync-backend\auth-service\src\main\java\com\medsync\auth\config\SecurityConfig.java
+C:\Users\harig\Desktop\Medsync\medsync-backend\auth-service\src\main\java\com\medsync\auth\entity\User.java
+C:\Users\harig\Desktop\Medsync\medsync-backend\auth-service\src\main\java\com\medsync\auth\dto\LoginResponse.java
+C:\Users\harig\Desktop\Medsync\medsync-backend\auth-service\src\main\java\com\medsync\auth\exception\GlobalExceptionHandler.java
+C:\Users\harig\Desktop\Medsync\medsync-backend\auth-service\src\main\java\com\medsync\auth\repository\UserRepository.java
+C:\Users\harig\Desktop\Medsync\medsync-backend\auth-service\src\main\java\com\medsync\auth\service\AuthService.java

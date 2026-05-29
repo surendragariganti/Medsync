@@ -1,0 +1,13 @@
+import api from './api';
+export const getPatients = () => api.get('/patients');
+export const getPatient = (id) => api.get(`/patients/${id}`);
+export const createPatient = (data) => api.post('/patients', data);
+export const updatePatient = (id, data) => api.put(`/patients/${id}`, data);
+export const countPatients = () => api.get('/patients/count');
+export const getBeds = (ward) => api.get('/beds', { params: ward ? { ward } : {} });
+export const getBedSummary = () => api.get('/beds/summary');
+export const assignBed = (bedId, patientId) => api.put(`/beds/${bedId}/assign`, { patientId });
+export const releaseBed = (bedId) => api.put(`/beds/${bedId}/release`);
+export const updateBedStatus = (bedId, status) => api.put(`/beds/${bedId}/status`, { status });
+export const getMedicalRecords = (patientId) => api.get(`/patients/${patientId}/records`);
+export const addMedicalRecord  = (patientId, data) => api.post(`/patients/${patientId}/records`, data);

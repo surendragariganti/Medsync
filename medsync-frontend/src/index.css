@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background: #EEF2F7;
+  color: #1A2530;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+#root { min-height: 100vh; }
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-sm font-medium cursor-pointer transition-opacity duration-150;
+  }
+  .btn:hover { opacity: 0.88; }
+  .btn-primary   { @apply bg-p500 text-white border-0; }
+  .btn-secondary { @apply bg-white text-n700 border border-n200; }
+  .btn-danger    { @apply bg-red-50 text-red-600 border border-red-200; }
+  .btn-ai        { @apply text-white border-0; background: linear-gradient(135deg, #2D5A8E, #008C8C); }
+
+  .card { @apply bg-white rounded-xl p-5 border border-n200 shadow-sm mb-3.5; }
+  .card-title { @apply text-sm font-semibold text-n700; }
+
+  .badge { @apply inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-0.5 rounded-full; }
+  .badge-success { @apply bg-green-50 text-green-700; }
+  .badge-warning { @apply bg-yellow-50 text-yellow-700; }
+  .badge-danger  { @apply bg-red-50 text-red-600; }
+  .badge-info    { @apply bg-blue-50 text-blue-700; }
+  .badge-teal    { @apply bg-p50 text-p600; }
+  .badge-navy    { @apply bg-s50 text-s500; }
+
+  .form-input {
+    @apply w-full px-3 py-2 border border-n200 rounded-lg text-sm text-n800 bg-white outline-none
+           focus:border-p400 transition-all duration-150;
+  }
+  .form-label { @apply block text-xs font-medium text-n600 mb-1; }
+}
